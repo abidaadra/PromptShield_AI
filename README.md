@@ -1,2 +1,2 @@
 # PromptShield_AI
-## Prompt injection detector
+## Prompt Injection Detector
